@@ -1,0 +1,294 @@
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(129, 140, 248, 0.28), transparent 28rem),
+    radial-gradient(circle at 88% 72%, rgba(45, 212, 191, 0.22), transparent 30rem),
+    linear-gradient(135deg, #eef2ff 0%, #f8fafc 48%, #ecfeff 100%);
+  font-family: Arial, sans-serif;
+  color: #172033;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.content h1 {
+  color: #4338ca;
+  letter-spacing: -1px;
+}
+
+.content p {
+  color: #64748b;
+}
+
+.task-input {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px 14px;
+  border: 1px solid rgba(148, 163, 184, 0.55);
+  border-radius: 12px;
+  box-sizing: border-box;
+  font: inherit;
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 8px 24px rgba(79, 70, 229, 0.08);
+  backdrop-filter: blur(12px);
+}
+
+.task-form {
+  width: calc(100% - 40px);
+  max-width: 760px;
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  margin: 24px auto 0;
+  flex-wrap: wrap;
+}
+
+.task-form .task-input {
+  width: auto;
+  flex: 1 1 220px;
+  margin: 0;
+}
+
+.reminder-field {
+  display: flex;
+  flex: 1 1 210px;
+  flex-direction: column;
+  gap: 6px;
+  color: #475569;
+  font-size: 0.8rem;
+}
+
+.reminder-field input {
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 10px;
+  border: 1px solid rgba(148, 163, 184, 0.55);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.78);
+  color: #172033;
+  font: inherit;
+}
+
+.add-button {
+  border: 0;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  padding: 0 18px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 8px 18px rgba(99, 102, 241, 0.25);
+  min-height: 42px;
+}
+
+.task-summary {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  color: #64748b;
+  padding: 0 20px;
+  flex-wrap: wrap;
+}
+
+.task-summary button {
+  border: 0;
+  background: none;
+  color: #dc2626;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.task-input:focus {
+  outline: 2px solid #0ea5e9;
+}
+
+footer {
+  position: relative;
+  overflow: hidden;
+  color: #e0e7ff;
+  text-align: center;
+  padding: 28px 20px;
+  margin-top: auto;
+  border-top: 1px solid rgba(165, 180, 252, 0.28);
+  background: linear-gradient(120deg, #1e1b4b, #312e81 55%, #164e63);
+  box-sizing: border-box;
+  box-shadow: 0 -12px 32px rgba(49, 46, 129, 0.14);
+}
+
+footer h3 {
+  margin: 0 0 6px;
+  color: white;
+  font-size: 1.1rem;
+  letter-spacing: 0.04em;
+}
+
+footer p {
+  margin: 0;
+  color: #c7d2fe;
+  font-size: 0.9rem;
+}
+.activity-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+.card{
+  background: rgba(255, 255, 255, 0.82);
+  padding: 20px;
+  width: 200px;
+  min-height: 190px;
+  text-align: left;
+  margin: 0;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(79, 70, 229, 0.12);
+  box-sizing:border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  backdrop-filter: blur(14px);
+}
+
+.card h2,
+.card p {
+  margin: 0;
+  text-align: center;
+}
+
+.card h2 {
+  margin-bottom: 6px;
+}
+
+.card p {
+  margin-bottom: 10px;
+  min-height: 20px;
+}
+
+.task-reminder {
+  display: block;
+  margin: 4px 0 10px;
+  color: #4338ca;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.card label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-align: left;
+    min-height: 40px;
+    margin-top: auto;
+}
+
+.card label input {
+  flex: 0 0 auto;
+}
+
+.card label span {
+  overflow-wrap: anywhere;
+}
+
+.edit-form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+}
+.card-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: auto;
+  padding-top: 12px;
+}
+.card-actions button {
+  border: 0;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  padding: 8px 10px;
+  cursor: pointer;
+  flex: 1;
+}
+.card.completed {
+  background: linear-gradient(145deg, rgba(236, 253, 245, 0.95), rgba(209, 250, 229, 0.92));
+  border: 2px solid #34d399;
+  box-shadow: 0 14px 32px rgba(16, 185, 129, 0.18);
+}
+.status-badge {
+  align-self: center;
+  margin: 2px 0 8px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #16a34a;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+.delete-button {
+  border: 0;
+  border-radius: 6px;
+  background: #dc2626;
+  color: white;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.empty-state {
+  color: #64748b;
+  width: 100%;
+  text-align: center;
+}
+.card:hover{
+  background: rgba(255, 255, 255, 0.94);
+    transform: scale(1.05);
+    box-shadow: 0 18px 38px rgba(79, 70, 229, 0.18);
+    cursor: pointer;
+}
+.btngroup {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.btngroup button {
+  border: none;
+  outline: none;
+  background: none;
+  cursor: pointer;
+
+}
+.btngroup button:hover {
+  color:blue;
+}
+.btngroup button.active {
+  color: #0369a1;
+  font-weight: bold;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  margin-top: 0;
+}
